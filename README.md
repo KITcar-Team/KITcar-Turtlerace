@@ -4,32 +4,33 @@ You find the instructions for what to do with the repo in the wiki.
 
 # Prerequisite
 In order to complete the turtlerace-onboarding,
-you need to have your own [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo)
+you need to have your own [fork](https://docs.gitlab.com/user/project/repository/forking_workflow/)
 of the repository.
-For that, viewing this repo in your browser on GitHub, click on the "fork"-button in the top right
+Make sure to select your username for `namespace`.
+For that, viewing this repo in your browser on GitLab, click on the "fork"-button in the top right
 and follow the wizard.
 Don't change the suggested name.
-This will create the forked repository at `https://github.com/<your username>/KITcar-Turtlerace`.
+This will create the forked repository at `https://git.kitcar-team.de/<your username>/KITcar-Turtlerace`.
 
 # Setup
-We recommend to work with the repository in combination with [kitcar-ws](https://github.com/KITcar-Team/kitcar-ws).
+We recommend to work with the repository in combination with [kitcar-ws](https://git.kitcar-team.de/kitcar/kitcar-ws).
 
 Here are the instructions on how to achieve this setup.
 
 0.  Choose a directory where you want to place all of the files.
     A common place would be for example in a folder like `~/kitcar/`. If
-    you don’t know what that means, read about it
+    you don’t know what this syntax means, read about it
     [here](<https://linuxvox.com/blog/home-in-linux/>) or ask your
     favorite LLM).
 
-1.  At KITcar, we use the [`kitcar-ws`](https://github.com/KITcar-Team/kitcar-ws) repository for development.
+1.  At KITcar, we use the [`kitcar-ws`](https://git.kitcar-team.de/kitcar/kitcar-ws) repository for development.
     This repository contains a template for ROS development and vscode-configuration.
     More importantly, it also provides a
     [devcontainer](https://code.visualstudio.com/docs/devcontainers/create-dev-container).
     This devcontainer provides an environment where ROS 2 and all other dependencies are installed,
     facilitating development.
     To set up this devcontainer, follow the
-    [readme in kitcar-ws](https://github.com/KITcar-Team/kitcar-ws/blob/main/README.md).
+    [readme in kitcar-ws](https://git.kitcar-team.de/kitcar/kitcar-ws/blob/main/README.md).
     You can skip the `colcon build --symlink-install` step because we don't need to build any of the standard projects.
 
 2.  After following the instructions,
@@ -49,9 +50,9 @@ Here are the instructions on how to achieve this setup.
     Here, we want to add the turtlerace-repo as well.
     You do this by running
     ```
-    git clone https://github.com/<your username>/KITcar-Turtlerace
+    git clone https://git.kitcar-team.de/<your username>/KITcar-Turtlerace
     ```
-    Replace `<your username>` with your actual GitHub username.
+    Replace `<your username>` with your actual username.
     This will actually clone the fork that you created of the repository.
 
 4.  From now on, you want to run all commands inside the turtlerace folder.
